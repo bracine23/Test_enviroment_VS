@@ -1,12 +1,5 @@
-#!/usr/bin/env python3
-"""
-Point d'entrée principal du projet Python.
-"""
-
-def main():
-    """Fonction principale."""
-    print("Bienvenue dans votre projet Python! 🐍")
-    print("Commencez par modifier ce fichier pour ajouter votre logique.")
+def salutation():
+    return "Système de traitement initialisé avec succès."
 
 if __name__ == "__main__":
-    main()
+    print(salutation())
