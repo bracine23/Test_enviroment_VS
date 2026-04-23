@@ -1,0 +1,10 @@
+# Dépendances principales
+# Ajouter les packages dont vous avez besoin ici
+# Exemple:
+# requests==2.31.0
+# numpy==1.24.3
+
+# Dépendances de développement (à ajouter optionnellement)
+# pytest==7.4.0
+# black==23.7.0
+# pylint==2.17.5
